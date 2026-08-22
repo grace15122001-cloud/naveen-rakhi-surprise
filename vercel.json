@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/send-rakhi.js": {
+      "maxDuration": 30
+    }
+  }
+}
