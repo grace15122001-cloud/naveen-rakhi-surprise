@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap');
+
+:root{font-family:"Baloo 2",system-ui,sans-serif;color:#4b2345;background:#fff5fb;font-synthesis:none}
+*{box-sizing:border-box}
+body{margin:0;min-width:320px}
+button,input{font:inherit}
+button{cursor:pointer}
+.app{min-height:100vh;overflow:hidden;position:relative;padding:18px 16px 35px;background:radial-gradient(circle at 10% 10%,#ffd4e9 0,transparent 25%),radial-gradient(circle at 90% 20%,#ffe5a8 0,transparent 25%),linear-gradient(135deg,#fff0f8,#fff9e9 50%,#f5eaff)}
+.background-orbs span{position:absolute;border-radius:50%;filter:blur(2px);opacity:.35;animation:float 8s ease-in-out infinite}
+.background-orbs span:nth-child(1){width:110px;height:110px;background:#ff75ae;left:-35px;top:16%}
+.background-orbs span:nth-child(2){width:80px;height:80px;background:#ffd35c;right:-20px;top:48%;animation-delay:1s}
+.background-orbs span:nth-child(3){width:120px;height:120px;background:#bd8cff;left:25%;bottom:5%;animation-delay:2s}
+.background-orbs span:nth-child(4){width:60px;height:60px;background:#ff927e;right:25%;top:8%;animation-delay:3s}
+@keyframes float{50%{transform:translateY(-18px) translateX(8px)}}
+.screen{width:min(880px,100%);margin:0 auto;min-height:calc(100vh - 150px);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative;z-index:2}
+.hero{padding:35px 8px}
+.garland,.fireworks{font-size:clamp(28px,7vw,52px);letter-spacing:7px}
+.eyebrow{font-weight:700;text-transform:uppercase;letter-spacing:2px;color:#bd4f85}
+h1,h2,h3{font-family:"Playfair Display",serif}
+h1{font-size:clamp(38px,8vw,72px);line-height:1.05;margin:15px 0;color:#8e275f}
+h2{font-size:clamp(28px,6vw,48px);line-height:1.15}
+.names{font-size:clamp(28px,6vw,44px);font-weight:800;color:#d13b79;margin:20px 0}
+.lead,.card p,.final p,.rakhi>p{font-size:clamp(17px,2.8vw,22px);line-height:1.55;max-width:720px}
+.card,.question-card{background:#ffffffd9;backdrop-filter:blur(12px);border:2px solid #fff;box-shadow:0 20px 70px #b83e6d20;border-radius:32px;padding:34px 25px;width:min(700px,100%)}
+.sticker{font-size:48px}
+.primary,.secondary,.yes,.no{border:0;border-radius:999px;padding:14px 24px;font-weight:800;transition:.2s;box-shadow:0 8px 20px #8f28552a}
+.primary{background:linear-gradient(135deg,#ff4f9a,#b34ce2);color:white;font-size:18px}
+.secondary{background:#fff;color:#9a3269;border:2px solid #ffc4dc;margin:6px}
+.primary:hover,.yes:hover,.secondary:hover{transform:translateY(-2px) scale(1.02)}
+.text-button{background:none;border:0;color:#a53e72;margin-top:15px;text-decoration:underline}
+.progress-wrap{width:min(700px,100%);margin-bottom:16px;font-weight:700;color:#a63a70}
+.progress{height:12px;border-radius:20px;background:#ffd7e8;overflow:hidden;margin-top:7px}
+.progress span{display:block;height:100%;background:linear-gradient(90deg,#ff4f9a,#a950e8);transition:width .5s}
+.question-card{position:relative}
+.question-number{font-size:64px;font-weight:800;color:#ffd0e4;line-height:1}
+.question-card h2{color:#6e2b5c}
+.buttons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.yes{background:#ff4f9a;color:#fff;font-size:20px;min-width:150px}
+.no{background:#fff;color:#c25a83;border:2px solid #ffb7d5;font-size:20px;min-width:150px}
+.hint{color:#a76b8b}
+.popup{position:fixed;z-index:20;bottom:28px;left:50%;transform:translateX(-50%);background:#4d2042;color:#fff;padding:14px 22px;border-radius:18px;box-shadow:0 15px 40px #4d204266;max-width:90vw}
+.effect{position:fixed;z-index:50;pointer-events:none;top:0}
+.final .score{font-size:24px;font-weight:800;color:#bb3b78}
+.final h2 span{display:block;color:#df3278}
+.hug{font-size:80px;margin:15px}
+.rakhi{padding-top:25px}
+.camera-box{width:min(650px,100%);padding:18px;background:#ffffffd9;border-radius:28px;box-shadow:0 15px 50px #9b3c6422}
+video{width:100%;max-height:55vh;object-fit:cover;border-radius:20px;background:#31152a;transform:scaleX(-1)}
+.camera-label{font-size:22px;font-weight:800;margin:15px}
+.error{color:#b32350;font-weight:700}
+.success{color:#258653;font-weight:800}
+.rakhi-card{width:min(520px,100%);background:#fff7fc;border:8px solid #ffb7d4;border-radius:28px;padding:20px;position:relative;box-shadow:0 20px 60px #a8326525}
+.rakhi-card img{width:100%;max-height:480px;object-fit:cover;border-radius:18px}
+.rakhi-card h2{margin:10px 0 0;color:#a62e69}
+.rakhi-card p{margin:2px;font-size:18px}
+.card-decoration{font-size:24px;letter-spacing:6px;margin:8px}
+.overlay-rakhi{font-size:50px;position:absolute;right:20px;top:44%;filter:drop-shadow(0 4px 4px #0002)}
+.action-row{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:20px 0}
+.qr-section{position:relative;z-index:2;width:min(700px,100%);margin:20px auto;text-align:center}
+.qr-card{background:#fff;border-radius:25px;padding:20px;display:inline-flex;flex-direction:column;align-items:center;box-shadow:0 15px 45px #9c38641a}
+.qr-card p{max-width:360px;font-size:17px}
+.qr-card small{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+footer{text-align:center;position:relative;z-index:2;color:#9c5c7d;margin-top:20px}
+@media(max-width:600px){.screen{min-height:calc(100vh - 125px)}.card,.question-card{padding:25px 18px;border-radius:25px}.buttons{gap:10px}.yes,.no{min-width:135px}.app{padding-inline:10px}.action-row>*{width:100%}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}}
